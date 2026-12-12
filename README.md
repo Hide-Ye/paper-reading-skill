@@ -73,9 +73,9 @@ $paper-reading 请辅助我逐段阅读这篇论文：[论文链接或 PDF]。
 
 ### 记忆的范围
 
-memory 用于调整讲解重心，可以独立于你自己的论文笔记数据库存在。它不要求同步个人资料库，也不承担完整学习管理系统的职责。
+读者知识用于调整讲解深度。单篇进度只记录论文版本、停留位置和未完问题。你可以要求重新解释一个概念，同时保留阅读位置。
 
-存储位置由用户配置或宿主可用的持久化能力决定，不固定为某台机器的绝对路径。个人 memory 与分发的 skill 文件分开保存。没有持久化能力时仍可在当前对话中使用，但不能保证跨会话保留；你可以纠正或移除记忆。
+你可以纠正或移除记忆。持久记录只保留一份，存放在你指定或宿主允许的位置，与分发文件分开。没有持久存储时只在当前会话接续。无需同步个人笔记库。
 
 ### 能力与依赖
 
@@ -152,9 +152,9 @@ This installs a skill, not a published marketplace plugin. See the [official Ope
 
 ### Memory scope
 
-Memory helps adjust explanations. It can remain independent of a personal paper-notes database and does not require synchronization or a complete learning-management system.
+Reader knowledge guides the depth of an explanation. A paper bookmark tracks the version, reading position and open questions. You can revisit a concept without losing your place.
 
-Use the user's configured storage or an available persistent host facility, keeping personal memory separate from distributed skill files. Without persistence, adaptation still works within the current conversation, but cross-session recall is unavailable. Users can correct or remove remembered information.
+You can correct or remove memories. Keep a single copy in your chosen location or a supported host store, separate from distributed files. Without persistent storage, continuity is limited to the current conversation. Syncing a personal notes database is optional.
 
 ### Capabilities and dependencies
 
